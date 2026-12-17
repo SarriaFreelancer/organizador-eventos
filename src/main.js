@@ -1,0 +1,20 @@
+import '@fontsource-variable/bodoni-moda';
+import '@fontsource-variable/bodoni-moda/wght-italic.css';
+import '@fontsource-variable/jost';
+import './styles/tokens.css'; import './styles/base.css'; import './styles/sections.css';
+import { Header, initHeader } from './components/header.js';
+import { Hero } from './components/hero.js';
+import { Services } from './components/services.js';
+import { About } from './components/about.js';
+import { Gallery } from './components/gallery.js';
+import { Why } from './components/why.js';
+import { Process } from './components/process.js';
+import { Testimonials } from './components/testimonials.js';
+import { Contact } from './components/contact.js';
+import { Footer } from './components/footer.js';
+import { initReveal } from './lib/reveal.js';
+import { initSparkles } from './lib/sparkles.js';
+import { initForm } from './lib/quote.js';
+
+document.getElementById('app').innerHTML = Header() + `<main>${Hero()}${Services()}${About()}${Gallery()}${Why()}${Process()}${Testimonials()}${Contact()}</main>` + Footer();
+initHeader(); initReveal(); initSparkles(); initForm();
